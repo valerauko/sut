@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://github.com/seerr-team/seerr
     path: charts/seerr-chart
-    targetRevision: "0110e75"
+    targetRevision: "fc53b3d"
 
     helm:
       releaseName: seerr
