@@ -9,6 +9,7 @@ spec:
 
   privateKey:
     algorithm: ECDSA
+    size: 384
 
   # Avoid using commonName for DNS names in end-entity (leaf) certificates. Unless you have a specific
   # need for it in your environment, use dnsNames exclusively to avoid issues with commonName.
