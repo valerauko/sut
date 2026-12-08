@@ -39,6 +39,13 @@ spec:
           default:
             defaultCertificate:
               secretName: dekiru-tech-tls
+        tlsOptions:
+          default:
+            minVersion: VersionTLS12
+            curvePreferences:
+              - X25519MLKEM768
+              - SecP384r1MLKEM1024
+              - CurveP384
         ports:
           web:
             observability:
